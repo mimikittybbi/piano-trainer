@@ -10,7 +10,7 @@ Beginners learning to read piano sheet music often struggle to build speed and a
 
 Piano Trainer presents piano note flashcards in the command line, checks the user's answer, tracks streaks and scores, and saves practice progress to `scores.txt`.
 
-![System Diagram]((https://drive.google.com/file/d/16RsYnGA-rPYaywxqsWmP3Crey0XEmdx6/view?usp=sharing))
+![System Diagram](https://drive.google.com/file/d/16RsYnGA-rPYaywxqsWmP3Crey0XEmdx6/view?usp=sharing)
 
 ## MVP Scope
 
