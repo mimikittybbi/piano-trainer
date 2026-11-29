@@ -72,3 +72,4 @@ High score saved to scores.txt
 - [ ] Show average response time alongside the high score
 ## Demo
 Video walkthrough
+(https://canva.link/w93205qj2bt1dvt)
