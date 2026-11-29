@@ -5,10 +5,10 @@ import java.util.Random;
  */
 public class NoteGenerator {
     private static final String[] NOTE_NAMES = {
-        "C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"
+        "C", "C#","Cb", "D", "D#", "Db", "E", "E#","Eb", "F", "F#","Fb", "G", "G#","Gb", "A", "A#","Ab", "B", "B#","Bb"
     };
-    private static final int MIN_OCTAVE = 3;
-    private static final int MAX_OCTAVE = 5;
+    private static final int MIN_OCTAVE = 0;
+    private static final int MAX_OCTAVE = 9;
 
     private final Random random;
 
