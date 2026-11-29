@@ -30,16 +30,19 @@ System Diagram: (https://drive.google.com/file/d/16RsYnGA-rPYaywxqsWmP3Crey0XEmd
 - Git
 ## Steps
 ### Clone the repository:
-bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+```bash
+git clone https://github.com/mimikittybbi/piano-trainer.git
+cd piano-trainer
+```
 ### Compile the source files:
-bash
+```bash
 mkdir -p out
 javac -d out src/*.java
+```
 ### Run the program:
-bash
+```bash
 java -cp out Main
+```
 Type the name of the note shown (for example C), then press Enter. Type quit to end the session.
 ### Example Session
 Welcome to Piano Trainer!
