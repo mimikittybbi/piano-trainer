@@ -9,8 +9,8 @@ public class Note {
     /**
      * Creates a note.
      *
-     * @param name   the note name, for example "C" or "F#"
-     * @param octave the octave number, for example 4
+     * @param name: the note name
+     * @param octave the octave number
      */
     public Note(String name, int octave) {
         this.name = name;
@@ -20,7 +20,7 @@ public class Note {
     /**
      * Returns the note name without the octave.
      *
-     * @return the note name, for example "F#"
+     * @return the note name
      */
     public String getName() {
         return name;
@@ -36,7 +36,7 @@ public class Note {
     }
 
     /**
-     * Returns the note as it is shown to the player, such as "C4".
+     * Returns the note as it is shown to the player
      *
      * @return the note name followed by the octave
      */
